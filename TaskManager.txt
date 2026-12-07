@@ -1,1 +1,2 @@
 void ShowTasks();
+void AddTask();
